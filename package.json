@@ -4,7 +4,7 @@
   "description": "Discord Welcome Bot",
   "main": "index.js",
   "dependencies": {
-    "canvas": "^2.7.0",
+    "canvas": "^3.0.0",
     "discord.js": "^12.5.3",
     "dotenv": "^9.0.0",
     "node.js": "^0.0.1-security"
